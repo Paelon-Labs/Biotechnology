@@ -119,6 +119,7 @@ RCUS,Arcus Biosciences Inc. Common Stock,$20.13,0.11,0.549%,2898,United States,2
 ZLAB,Zai Lab Limited American Depositary Shares,$23.61,-0.06,-0.253%,2654,China,2017,925338,Health Care,Biotechnology: Pharmaceutical Preparations
 VERA,Vera Therapeutics Inc. Class A Common Stock,$36.29,-0.31,-0.847%,2623,United States,2021,1024254,Health Care,Biotechnology: Pharmaceutical Preparations
 HCM,HUTCHMED (China) Limited American Depositary Shares,$14.95,-0.005,-0.033%,2607,Hong Kong,2016,20882,Health Care,Biotechnology: Pharmaceutical Preparations
+LYCA,Lycia Therapeutics Inc. Common Stock,$42.87,5.06,13.383%,2473,United States,2026,542692,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 BRVE,Braveheart Bio Inc. Common Stock,$27.52,0.93,3.498%,2473,United States,2026,297777,Health Care,Biotechnology: Pharmaceutical Preparations
 LKFT,Lakefront Biotherapeutics American Depositary Shares,$37.50,0.24,0.644%,2471,Belgium,2015,208379,Health Care,Biotechnology: Pharmaceutical Preparations
 PBH,Prestige Consumer Healthcare Inc. Common Stock,$51.61,0.05,0.097%,2446,United States,2005,673206,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -131,7 +132,6 @@ NEOG,Neogen Corporation Common Stock,$10.88,0.01,0.092%,2375,United States,1989,
 STOK,Stoke Therapeutics Inc. Common Stock,$36.28,-1.82,-4.777%,2372,United States,2019,1115379,Health Care,Biotechnology: Pharmaceutical Preparations
 IMNM,Immunome Inc. Common Stock,$19.87,0.12,0.608%,2346,United States,2020,1074292,Health Care,Biotechnology: Pharmaceutical Preparations
 PRGO,Perrigo Company plc Ordinary Shares,$16.12,0.06,0.374%,2237,United States,,1853590,Health Care,Biotechnology: Pharmaceutical Preparations
-LYCA,Lycia Therapeutics Inc. Common Stock,$42.87,5.06,13.383%,2233,United States,2026,542692,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 TRVI,Trevi Therapeutics Inc. Common Stock,$15.66,-0.321,-2.009%,2232,United States,2019,1327579,Health Care,Biotechnology: Pharmaceutical Preparations
 BHVN,Biohaven Ltd. Common Shares ,$14.43,-1.06,-6.843%,2179,United States,2022,2092470,Health Care,Biotechnology: Pharmaceutical Preparations
 RXRX,Recursion Pharmaceuticals Inc. Class A Common Stock,$3.49,0.0541,1.573%,2175,United States,2021,17617497,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
@@ -225,6 +225,7 @@ AURA,Aura Biosciences Inc. Common Stock,$8.19,-0.065,-0.788%,851,United States,2
 SANA,Sana Biotechnology Inc. Common Stock,$2.77,0.025,0.909%,831,United States,2021,5068777,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 APMD,Apnimed Inc. Common Stock,$19.85,0.01,0.050%,826,United States,2026,352697,Health Care,Biotechnology: Pharmaceutical Preparations
 OLMA,Olema Oncology Inc. Common Stock,$9.36,0.16,1.739%,819,United States,2020,1633013,Health Care,Biotechnology: Pharmaceutical Preparations
+HELP,Helus Pharma Inc. Common Stock,$8.37,-0.39,-4.452%,818,Canada,,1766449,Health Care,Biotechnology: Pharmaceutical Preparations
 RIGL,Rigel Pharmaceuticals Inc. Common Stock,$42.54,-0.62,-1.437%,801,United States,2000,440296,Health Care,Biotechnology: Pharmaceutical Preparations
 NVCT,Nuvectis Pharma Inc. Common Stock,$23.26,0.56,2.467%,799,United States,2022,146125,Health Care,Biotechnology: Pharmaceutical Preparations
 BBTX,Bambusa Therapeutics Inc. Common stock,$19.74,3.53,21.777%,797,United States,2026,212189,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
@@ -244,7 +245,6 @@ TVGN,Tevogen Inc. Common Stock,$9.97,0.75,8.134%,684,United States,2022,29852,He
 AVBP,ArriVent BioPharma Inc. Common Stock,$13.16,-0.35,-2.591%,680,United States,2024,619126,Health Care,Biotechnology: Pharmaceutical Preparations
 ANNX,Annexon Inc. Common Stock,$3.52,-0.085,-2.361%,670,United States,2020,4580685,Health Care,Biotechnology: Pharmaceutical Preparations
 WVE,Wave Life Sciences Inc. Common Stock,$3.39,0.15,4.630%,668,Singapore,2015,4161669,Health Care,Biotechnology: Pharmaceutical Preparations
-HELP,Helus Pharma Inc. Common Stock,$8.37,-0.39,-4.452%,667,Canada,,1766449,Health Care,Biotechnology: Pharmaceutical Preparations
 ENTX,Entera Bio Ltd. Ordinary Shares,$3.82,-0.11,-2.799%,665,Israel,2018,335294,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 ABUS,Arbutus Biopharma Corporation Common Stock,$4.33,0.075,1.761%,664,Canada,,1476180,Health Care,Biotechnology: Pharmaceutical Preparations
 DSGN,Design Therapeutics Inc. Common Stock,$10.37,-0.115,-1.097%,663,United States,2021,335449,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -518,7 +518,7 @@ NSRX,Nasus Pharma Ltd. Ordinary Shares,$2.50,0.0484,1.974%,29,,2025,13721,Health
 AYTU,Aytu BioPharma Inc.  Common Stock,$2.68,0,0.000%,29,United States,,125070,Health Care,Biotechnology: Pharmaceutical Preparations
 ABVC,ABVC BioPharma Inc. Common Stock,$1.05,0.05,5.000%,28,United States,,72607,Health Care,Biotechnology: Pharmaceutical Preparations
 KLRS,Kalaris Therapeutics Inc. Common Stock,$1.18,0.08,7.273%,28,United States,2020,1754837,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
-BCTX,BriaCell Therapeutics Corp. Common Shares,$3.21,-0.305,-8.689%,27,Canada,,829618,Health Care,Biotechnology: Pharmaceutical Preparations
+BCTX,BriaCell Therapeutics Corp. Common Shares,$3.21,-0.305,-8.689%,28,Canada,,829618,Health Care,Biotechnology: Pharmaceutical Preparations
 AARD,Aardvark Therapeutics Inc. Common Stock,$1.21,-0.03,-2.419%,26,United States,2025,142021,Health Care,Biotechnology: Pharmaceutical Preparations
 SCYX,SCYNEXIS Inc. Common Stock,$2.66,-0.27,-9.215%,26,United States,2014,105053,Health Care,Biotechnology: Pharmaceutical Preparations
 DWTX,Dogwood Therapeutics Inc. Common Stock,$0.69,-0.1974,-22.356%,26,United States,2020,279112,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -610,6 +610,7 @@ ACXP,Acurx Pharmaceuticals Inc. Common Stock,$1.01,0,0.000%,6,United States,2021
 ENSC,Ensysce Biosciences Inc. Common Stock,$0.31,-0.0179,-5.403%,6,United States,,244337,Health Care,Biotechnology: Pharmaceutical Preparations
 ADXN,Addex Therapeutics Ltd American Depositary Shares,$3.45,-0.16,-4.432%,6,Switzerland,,18758,Health Care,Biotechnology: Pharmaceutical Preparations
 CVKD,Cadrenal Therapeutics Inc. Common Stock,$1.46,0.02,1.389%,6,United States,2023,38290,Health Care,Biotechnology: Pharmaceutical Preparations
+QCLS,Q/C Technologies Inc. Common Stock,$0.45,0.1634,57.033%,6,United States,2014,66034185,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 ENVB,Enveric Biosciences Inc. Common Stock,$1.32,0.0001,0.008%,5,United States,,21337,Health Care,Biotechnology: Pharmaceutical Preparations
 LGVN,Longeveron Inc. Class A Common Stock,$1.71,-0.037,-2.114%,5,United States,2021,22370,Health Care,Biotechnology: Pharmaceutical Preparations
 BMRA,Biomerica Inc. Common Stock,$1.25,0.05,4.184%,5,United States,,4637,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
@@ -636,11 +637,11 @@ CELZ,Creative Medical Technology Holdings Inc. Common Stock,$0.59,-0.0167,-2.772
 APRE,Aprea Therapeutics Inc. Common stock,$0.31,-0.0198,-6.085%,4,United States,2019,53965,Health Care,Biotechnology: Pharmaceutical Preparations
 MDCX,Medicus Pharma Ltd. Common Stock  ,$1.45,-0.05,-3.333%,4,Canada,,53928,Health Care,Biotechnology: Pharmaceutical Preparations
 XBIO,Xenetic Biosciences Inc. Common Stock,$1.78,-0.02,-1.111%,4,United States,,9501,Health Care,Biotechnology: Pharmaceutical Preparations
+NRSN,NeuroSense Therapeutics Ltd. Ordinary Shares,$1.11,-0.01,-0.893%,4,Israel,2021,364415,Health Care,Biotechnology: Pharmaceutical Preparations
 BTTC,Black Titan Corporation Ordinary Shares,$0.27,0.0024,0.909%,3,Malaysia,,35811,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 TRIB,Trinity Biotech plc American Depositary Shares,$4.90,-0.015,-0.305%,3,Ireland,1992,5611,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 VIVS,VivoSim Labs Inc. Common Stock,$0.20,-0.0796,-28.841%,3,United States,,4358660,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 KPRX,Kiora Pharmaceuticals Inc.  Common Stock,$0.88,0.0175,2.032%,3,United States,,12595,Health Care,Biotechnology: Pharmaceutical Preparations
-QCLS,Q/C Technologies Inc. Common Stock,$0.45,0.1634,57.033%,3,United States,2014,66034185,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 LTRN,Lantern Pharma Inc. Common Stock,$0.24,0.0041,1.730%,3,United States,2020,228628,Health Care,Biotechnology: Pharmaceutical Preparations
 CRIS,Curis Inc. Common Stock,$4.70,0.48,11.374%,3,United States,,121830,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 SCNX,Scienture Holdings Inc. Common Stock,$1.95,-0.02,-1.015%,3,United States,,8853,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -665,7 +666,6 @@ EOCN,Eocene Ltd. Ordinary Shares,$2.20,0.2,10.000%,2,Israel,2014,9841,Health Car
 REVB,Revelation Biosciences Inc. Common Stock,$3.29,0.01,0.305%,2,United States,2020,5370,Health Care,Biotechnology: Pharmaceutical Preparations
 IMNN,Imunon Inc. Common Stock,$0.34,-0.0498,-12.935%,2,United States,,288066,Health Care,Biotechnology: Pharmaceutical Preparations
 XRTX,XORTX Therapeutics Inc. Common Shares,$0.96,0.0468,5.143%,2,Canada,,40727,Health Care,Biotechnology: Pharmaceutical Preparations
-NRSN,NeuroSense Therapeutics Ltd. Ordinary Shares,$1.11,-0.01,-0.893%,2,Israel,2021,364415,Health Care,Biotechnology: Pharmaceutical Preparations
 SXTP,60 Degrees Pharmaceuticals Inc. Common Stock,$3.74,0,0.000%,2,United States,2023,1599109,Health Care,Biotechnology: Pharmaceutical Preparations
 SBFM,Sunshine Biopharma Inc. Common Stock,$2.45,-0.08,-3.162%,2,Canada,,21922,Health Care,Biotechnology: Pharmaceutical Preparations
 MBIO,Mustang Bio Inc. Common Stock,$0.27,-0.0327,-10.977%,2,United States,,48590,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -681,8 +681,9 @@ ARTL,Artelo Biosciences Inc. Common Stock,$1.71,0.14,8.917%,1,United States,,584
 DCOY,Decoy Therapeutics Inc. Common Stock,$0.63,-0.0323,-4.887%,1,United States,2015,95248,Health Care,Biotechnology: Pharmaceutical Preparations
 ELAB,PMGC Holdings Inc. Common Stock,$1.25,-0.065,-4.962%,1,United States,2023,56173,Health Care,Biotechnology: Pharmaceutical Preparations
 SLXN,Silexion Therapeutics Corp Ordinary Shares,$2.15,0.265,14.021%,1,Israel,,1109953,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
-SPRC,SciSparc Ltd. Ordinary Shares,$1.01,-0.04,-3.810%,1,Israel,,82600,Health Care,Biotechnology: Pharmaceutical Preparations
+CAPS,Capstone Holding Corp. Common Stock,$1.40,0,0.000%,1,United States,,6127,Health Care,Biotechnology: Pharmaceutical Preparations
 APVO,Aptevo Therapeutics Inc. Common Stock,$0.35,-0.042,-10.769%,1,United States,,669018,Health Care,Biotechnology: Pharmaceutical Preparations
+SPRC,SciSparc Ltd. Ordinary Shares,$1.01,-0.04,-3.810%,1,Israel,,82600,Health Care,Biotechnology: Pharmaceutical Preparations
 BDRX,Biodexa Pharmaceuticals plc American Depositary Shs,$2.25,0.06,2.740%,1,United Kingdom,,314709,Health Care,Biotechnology: Pharmaceutical Preparations
 SCNI,Scinai Immunotherapeutics Ltd. American Depositary Shares,$1.50,-0.13,-7.975%,0,Israel,2015,26466,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 MTNB,Matinas Biopharma Holdings Inc. Common Stock,$0.88,0.0234,2.721%,0,United States,2017,7915,Health Care,Biotechnology: Pharmaceutical Preparations
@@ -696,10 +697,10 @@ BFRGW,Bullfrog AI Holdings Inc. Warrants,$0.08,-0.0103,-11.394%,0,United States,
 PBMWW,Psyence Biomedical Ltd. Warrant,$0.01,0.0001,0.704%,0,Canada,,340,Health Care,Biotechnology: Pharmaceutical Preparations
 LIMNW,Liminatus Pharma Inc. Warrants,$0.04,-0.0056,-12.308%,0,United States,,1470,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 ERNAW,Ernexa Therapeutics Inc. Warrants,$0.03,-0.0118,-31.135%,0,United States,,2614,Health Care,Biotechnology: Pharmaceutical Preparations
+NRSNW,NeuroSense Therapeutics Ltd. Warrant,$0.01,-0.0035,-25.362%,0,Israel,2021,7893,Health Care,Biotechnology: Pharmaceutical Preparations
 APLMW,Apollomics Inc. Warrant,$0.01,-0.0001,-0.962%,0,United States,,302,Health Care,Biotechnology: Pharmaceutical Preparations
 ASBPW,Aspire-Lakewood Holdings Inc. Warrant,$0.02,-0.0004,-2.353%,0,United States,2022,20000,Health Care,Biotechnology: Pharmaceutical Preparations
 SBFMW,Sunshine Biopharma Inc. Warrant,$0.02,-0.0013,-5.098%,0,Canada,,10,Health Care,Biotechnology: Pharmaceutical Preparations
-NRSNW,NeuroSense Therapeutics Ltd. Warrant,$0.01,-0.0035,-25.362%,0,Israel,2021,7893,Health Care,Biotechnology: Pharmaceutical Preparations
 CDIOW,Cardio Diagnostics Holdings Inc Warrant,$0.01,-0.0032,-33.333%,0,United States,2022,1084,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
 CDTTW,CDT Equity Inc. Warrant,$0.01,-0.0006,-8.571%,0,United States,2022,12363,Health Care,Biotechnology: Pharmaceutical Preparations
 SXTPW,60 Degrees Pharmaceuticals Inc. Warrant,$0.02,0,0.000%,0,United States,2023,7223,Health Care,Biotechnology: Pharmaceutical Preparations
